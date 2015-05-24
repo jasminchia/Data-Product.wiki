@@ -1,12 +1,12 @@
 # Impact Of Severe Weather Events On Citizens And Economy
 
-The data set consists of 4 states 
+Basic goal of this report is to explore the NOAA Storm Database within 1 or multiple states.
 
-Basic goal of this report is to explore the NOAA Storm Database and answer 2 questions about severe weather events. 
+Due to performance issues, the data set only consists of 4 states  
 1. Texas
 2. California
 3. New York
 4. Tennessee
 
-Click on 1 or more states to generate the histogram showing the fatalities across the years.
-
+server.R consists of the code to generate the histogram by reading the input from the user
+ui.R generates the HTML input page for the user 
